@@ -52,7 +52,7 @@ Herramienta local para auditar webs según WCAG: escaneo con Playwright y axe-co
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, Playwright, MCP, Express, SQLite, Docker
 - 📖 [Caso de estudio](https://www.alejandropoveda.es/proyectos/accesibilidad)
 
-### 🗡️ [Heart of Fantasy](https://github.com/alejandropovedabisquert/heartoffantasywebsite) *(en desarrollo)*
+### 🗡️ [Heart of Fantasy](https://github.com/alejandropovedabisquert/heartoffantasywebsite)
 Web multilingüe para un MMORPG de supervivencia con muerte permanente y mundo generado proceduralmente.
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS
 - 🌐 [Ver web](https://www.heartoffantasy.com/)
